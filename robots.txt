@@ -1,0 +1,10 @@
+# User-agent directives for CyberDecode Pro
+User-agent: *
+Allow: /
+
+# Disallow access to hidden files or system files if any exist
+Disallow: /.*
+Disallow: /*.json$
+
+# Link to Sitemap
+Sitemap: https://hadjer-ksm.github.io/cyberdecode-pro/sitemap.xml
